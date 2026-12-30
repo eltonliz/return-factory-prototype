@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>退货返厂流程原型</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="prototype-shell">
+      <header class="demo-header">
+        <div>
+          <p class="eyebrow">Return Factory Prototype</p>
+          <h1>退货返厂流程原型</h1>
+          <p class="demo-desc">
+            围绕待返厂、生成返厂单、已锁定填物流、提交审核、供应商收货、返厂完成这一条链路演示。
+          </p>
+        </div>
+        <div class="demo-actions">
+          <button class="demo-btn" type="button" data-action="focus-app">查看 APP</button>
+          <button class="demo-btn" type="button" data-action="focus-admin">查看后台</button>
+          <button class="demo-btn ghost" type="button" data-action="reset-demo">重置演示数据</button>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="app-stage" id="appStage" aria-label="APP 退货返厂原型"></section>
+        <section class="admin-stage" id="adminStage" aria-label="后台门店退货返厂原型"></section>
+      </main>
+    </div>
+
+    <div id="modalRoot"></div>
+    <div id="toastRoot" class="toast-root"></div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
